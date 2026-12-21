@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anushka Mehra | Business Automation Specialist</title>
+<meta name="description" content="Business Automation Specialist building workflows, API integrations, scraping pipelines and AI-powered automations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fffdfa; --bg2:#f7f3ee; --text:#14201d; --muted:#5b6a66; --line:#e8e2da;
+  --accent:#0f766e; --card:#ffffff; --pill:rgba(255,255,255,.78);
+  --blob1:#fcd9b8; --blob2:#a8efd8; --blob3:#f8b9cb;
+  --code-bg:#0f2a26; --code-text:#e6f3ef;
+}
+:root[data-theme="dark"]{
+  --bg:#0a1412; --bg2:#0f1c19; --text:#eef6f3; --muted:#9db3ad; --line:#20332f;
+  --accent:#4fd1bf; --card:#12211e; --pill:rgba(18,33,30,.8);
+  --blob1:#6b3f1f; --blob2:#115e50; --blob3:#6b2a45;
+  --code-bg:#060e0c; --code-text:#e6f3ef;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;transition:background .25s,color .25s}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+
+/* nav */
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+nav .brand{font-weight:700;font-size:1.15rem}
+nav ul{display:flex;gap:28px;list-style:none;align-items:center}
+nav ul a{color:var(--muted);font-weight:500;font-size:.95rem}
+nav ul a:hover{color:var(--text)}
+#theme{background:none;border:0;color:var(--text);cursor:pointer;font-size:1.3rem;padding:4px 6px;line-height:1}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:72px 0 88px}
+.blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.75;z-index:0;pointer-events:none}
+.b1{width:480px;height:480px;background:var(--blob1);left:-120px;top:20px}
+.b2{width:420px;height:420px;background:var(--blob2);left:300px;top:340px}
+.b3{width:420px;height:420px;background:var(--blob3);right:-100px;top:140px}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr 1fr;gap:48px;align-items:center}
+.avatar{width:150px;height:150px;border-radius:50%;border:4px solid var(--accent);position:relative;overflow:hidden;background:var(--accent);display:grid;place-items:center;color:#fff;font-size:2.8rem;font-weight:700}
+.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.status{display:inline-flex;align-items:center;gap:8px;margin:22px 0 14px;padding:8px 16px;border-radius:999px;background:var(--pill);border:1px solid var(--line);font-weight:500;font-size:.95rem}
+.status i{width:9px;height:9px;border-radius:50%;background:#22c55e}
+h1{font-size:clamp(2.6rem,6vw,4.4rem);line-height:1.05;font-weight:800;letter-spacing:-.03em}
+.role{margin-top:14px;font-size:1.5rem;font-weight:600;color:var(--accent)}
+.facts{display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin:26px 0}
+.fact{display:inline-flex;align-items:center;gap:10px;padding:10px 18px;border-radius:999px;background:var(--pill);border:1px solid var(--line);font-weight:500;font-size:.95rem}
+.lead{color:var(--muted);font-size:1.15rem;max-width:34em}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:999px;border:1px solid var(--text);font-weight:600;font-size:.95rem;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.solid{background:var(--accent);border-color:var(--accent);color:#fff}
+:root[data-theme="dark"] .btn.solid{color:#06201b}
+:root[data-theme="dark"] .avatar{color:#06201b}
+
+/* code card */
+.code{background:var(--code-bg);color:var(--code-text);border-radius:26px;padding:24px 28px 30px;font-family:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;font-size:.92rem;line-height:1.9;box-shadow:0 30px 60px -20px rgba(15,90,80,.4);overflow-x:auto}
+.dots{display:flex;gap:8px;margin-bottom:18px}
+.dots span{width:12px;height:12px;border-radius:50%}
+.dots span:nth-child(1){background:#ff5f57}.dots span:nth-child(2){background:#febc2e}.dots span:nth-child(3){background:#28c840}
+.code pre{font:inherit;white-space:pre}
+.k{color:#c792ea}.s{color:#c3e88d}.n{color:#f78c6c}
+
+/* sections */
+section.block{padding:84px 0;border-top:1px solid var(--line)}
+section.block:nth-of-type(even){background:var(--bg2)}
+h2{font-size:2rem;letter-spacing:-.02em;margin-bottom:28px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.about p{color:var(--muted);margin-bottom:14px;max-width:38em}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{padding:7px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:.9rem;font-weight:500}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+.card h3{font-size:1.1rem;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.95rem}
+.card .res{display:block;margin-top:14px;font-weight:700;color:var(--accent)}
+.tl{list-style:none;border-left:2px solid var(--line);margin-left:6px}
+.tl li{position:relative;padding:0 0 38px 28px}
+.tl li::before{content:"";position:absolute;left:-7px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+.tl h3{font-size:1.1rem}
+.tl .meta{color:var(--muted);font-size:.9rem;margin-bottom:8px}
+.tl ul{color:var(--muted);padding-left:18px;font-size:.95rem;max-width:46em}
+.contact p{color:var(--muted);margin-bottom:24px;max-width:34em}
+footer{padding:28px 0;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);text-align:center}
+
+@media(max-width:860px){
+  .hero .wrap,.about{grid-template-columns:1fr}
+  .grid3{grid-template-columns:1fr}
+  nav ul{gap:16px}
+  .b2{left:40px}
+}
+@media(max-width:520px){nav ul li:not(:last-child){display:none}}
+</style>
+</head>
+<body>
+<header>
+  <nav class="wrap" aria-label="Main">
+    <a class="brand" href="#top">Anushka Mehra</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><button id="theme" aria-label="Toggle dark mode">🌙</button></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+  <div class="wrap">
+    <div>
+      <div class="avatar">AM<img src="photo.jpg" alt="Anushka Mehra" onerror="this.remove()"></div>
+      <div class="status"><i></i>Open to opportunities</div>
+      <h1>Anushka Mehra</h1>
+      <p class="role">Business Automation Specialist</p>
+      <div class="facts">
+        <span class="fact">💼 Working at Nlink.tech</span>
+        <span class="fact">📍 Based in Dehradun, Uttarakhand</span>
+        <span class="fact">🎓 MBA in Finance &amp; International Business</span>
+      </div>
+      <p class="lead">2+ years building workflow automations, API integrations and AI-powered systems that cut manual effort by 60%+. Backed by a finance operations background.</p>
+      <div class="links">
+        <a class="btn solid" href="https://github.com/mehraanushka20-create" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://linkedin.com/in/anushka-mehra-502b78216" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="mailto:mehraanushka.20@gmail.com">Email</a>
+      </div>
+    </div>
+    <div class="code" aria-hidden="true">
+      <div class="dots"><span></span><span></span><span></span></div>
+<pre><span class="k">const</span> anushka = {
+  tools: [<span class="s">'n8n'</span>, <span class="s">'Make'</span>, <span class="s">'Zapier'</span>],
+  hoursSavedPerWeek: <span class="n">10</span>,
+  manualEffortCut: <span class="s">'60%+'</span>
+};
+
+<span class="k">async function</span> automate(task) {
+  <span class="k">return</span> task.map().connect().run();
+}</pre>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="about">
+  <div class="wrap about">
+    <div>
+      <h2>About</h2>
+      <p>I design automation systems that replace repetitive work: outreach, lead tracking, reporting and follow-ups. I connect tools through APIs and webhooks so data stays in sync without manual effort.</p>
+      <p>Before moving into automation I worked in finance: Tally, bank reconciliation, GST and ITC reconciliation. That background helps me build automations that handle money and compliance data carefully.</p>
+    </div>
+    <div>
+      <h2>Skills</h2>
+      <div class="chips">
+        <span class="chip">n8n</span><span class="chip">Make.com</span><span class="chip">Zapier</span><span class="chip">Power Automate</span>
+        <span class="chip">API Integration</span><span class="chip">Webhooks</span><span class="chip">Web Scraping</span><span class="chip">AI Workflows</span>
+        <span class="chip">Python</span><span class="chip">Airtable</span><span class="chip">Google Sheets</span><span class="chip">Excel</span>
+        <span class="chip">CRM Automation</span><span class="chip">Tally</span><span class="chip">GST / ITC</span><span class="chip">Lean Six Sigma Yellow Belt</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="work">
+  <div class="wrap">
+    <h2>Work</h2>
+    <div class="grid3">
+      <article class="card"><h3>Email outreach automation</h3><p>End-to-end outreach system with scraping, personalization and follow-ups.</p><span class="res">60%+ less manual effort</span></article>
+      <article class="card"><h3>AI email responder</h3><p>Generates contextual replies to incoming emails for faster handling.</p><span class="res">50% faster responses</span></article>
+      <article class="card"><h3>CRM and lead sync</h3><p>Lead tracking and follow-ups synced across 3 tools.</p><span class="res">10+ hours saved weekly</span></article>
+    </div>
+    <p style="margin-top:22px;color:var(--muted)">Replace these cards with links to your GitHub repos once they are published.</p>
+  </div>
+</section>
+
+<section class="block" id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <ul class="tl">
+      <li>
+        <h3>Business Automation Specialist and Finance Executive</h3>
+        <div class="meta">Nlink.tech, Dehradun · Jun 2024 – Present</div>
+        <ul>
+          <li>Built scraping pipelines covering 500+ prospects per month.</li>
+          <li>Created 5+ automated KPI dashboards in Google Sheets and Excel.</li>
+          <li>Optimized 10+ processes, raising team productivity by 30%.</li>
+          <li>Handled 200+ Tally entries and invoices monthly at 99% accuracy.</li>
+        </ul>
+      </li>
+      <li>
+        <h3>Finance Trainee</h3>
+        <div class="meta">Ravi Mehta (CA), Dehradun · Feb 2024 – May 2024</div>
+        <ul>
+          <li>Assisted GST filings (GSTR-1, GSTR-3B) for 20+ client accounts.</li>
+          <li>Reconciled ITC across 20+ client ledgers.</li>
+        </ul>
+      </li>
+      <li>
+        <h3>Finance Intern</h3>
+        <div class="meta">HDFC Bank, Dehradun · Jun 2023 – Jul 2023</div>
+        <ul>
+          <li>Supported KYC and account opening for 50+ customers.</li>
+          <li>Processed RTGS and NEFT transactions with zero errors.</li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="block contact" id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p>Have a process that eats up your team's time? Send me a message and we can look at what to automate first.</p>
+    <div class="links" style="margin-top:0">
+      <a class="btn solid" href="mailto:mehraanushka.20@gmail.com">Send an email</a>
+      <a class="btn" href="https://linkedin.com/in/anushka-mehra-502b78216" target="_blank" rel="noopener">Message on LinkedIn</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>© <span id="yr"></span> Anushka Mehra</footer>
+
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('theme'), saved=null;
+  try{saved=localStorage.getItem('theme')}catch(e){}
+  var dark=saved?saved==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;
+  function apply(){root.setAttribute('data-theme',dark?'dark':'light');btn.textContent=dark?'☀️':'🌙'}
+  apply();
+  btn.addEventListener('click',function(){dark=!dark;apply();try{localStorage.setItem('theme',dark?'dark':'light')}catch(e){}});
+  document.getElementById('yr').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
